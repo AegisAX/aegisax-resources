@@ -1,126 +1,125 @@
 {
-  "checked": "2026-11-29",
+  "checked": "2026-11-30",
   "sources": [
     {
       "id": "정보통신망 이용촉진 및 정보보호 등에 관한 법률",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     },
     {
       "id": "정보통신망 이용촉진 및 정보보호 등에 관한 법률 시행령",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     },
     {
       "id": "정보통신기반 보호법",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     },
     {
       "id": "정보통신기반 보호법 시행령",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     },
     {
       "id": "정보보호산업의 진흥에 관한 법률",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     },
     {
       "id": "정보보호산업의 진흥에 관한 법률 시행령",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     },
     {
       "id": "위치정보의 보호 및 이용 등에 관한 법률",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     },
     {
       "id": "위치정보의 보호 및 이용 등에 관한 법률 시행령",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     },
     {
       "id": "개인정보 보호법",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     },
     {
       "id": "개인정보 보호법 시행령",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     },
     {
       "id": "전자금융거래법",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     },
     {
       "id": "전자금융거래법 시행령",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     },
     {
       "id": "신용정보의 이용 및 보호에 관한 법률",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     },
     {
       "id": "신용정보의 이용 및 보호에 관한 법률 시행령",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     },
     {
       "id": "정보보호 및 개인정보보호 관리체계 인증 등에 관한 고시",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     },
     {
       "id": "위치정보의 관리적·기술적 보호조치 기준",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     },
     {
       "id": "위치정보보호 법규 위반에 대한 과징금 부과기준",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     },
     {
       "id": "개인위치정보사업등록 세부심사기준별 평가방법",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     },
     {
       "id": "개인정보의 안전성 확보조치 기준",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     },
     {
       "id": "표준 개인정보 보호지침",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     },
     {
       "id": "개인정보 영향평가에 관한 고시",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     },
     {
       "id": "개인정보 국외 이전 운영 등에 관한 규정",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     },
     {
       "id": "전자금융감독규정",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     },
     {
       "id": "전자금융감독규정시행세칙",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     },
     {
       "id": "신용정보업감독규정",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     },
     {
       "id": "pipc",
-      "checked": "2026-11-25",
-      "error": true
+      "checked": "2026-11-30"
     },
     {
       "id": "kisa-guide",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     },
     {
       "id": "kisa-manual",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     },
     {
       "id": "location-board",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     },
     {
       "id": "location-forms",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     },
     {
       "id": "spam",
@@ -129,15 +128,15 @@
     },
     {
       "id": "kisa-spam",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     },
     {
       "id": "fsc",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     },
     {
       "id": "fsec",
-      "checked": "2026-11-29"
+      "checked": "2026-11-30"
     }
   ],
   "documents": [
@@ -506,9 +505,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2026-11-05",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 개인정보의 안전성 확보조치 기준 안내서(2026.11.)",
@@ -517,9 +515,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2026-11-05",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 개인정보위 안내서 전체 목록('26.10.30. 기준)",
@@ -528,9 +525,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2026-10-30",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[기타 자료] 2025 가명정보 활용 우수사례집",
@@ -539,9 +535,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "가이드·안내서",
       "date": "2026-09-16",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 개인정보 보호책임자 지정·신고 실무 매뉴얼(2026.9.)",
@@ -550,9 +545,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2026-09-15",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 과징금 투자감경제도 안내서",
@@ -561,9 +555,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2026-09-11",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 개인정보 유출등 대응 안내서(2026.9.)",
@@ -572,9 +565,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2026-09-11",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 공공 AX 프라이버시 보호 안내서(2026.7.)",
@@ -583,9 +575,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2026-08-31",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 개인정보위 안내서 전체 목록(260731 기준)",
@@ -594,9 +585,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2026-08-03",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] (전 분야 마이데이터) 개인정보 전송요구권 제도 안내서(2026.6. 개정)",
@@ -605,9 +595,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2026-06-25",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 보건의료데이터 활용 가이드라인(2025.12.)",
@@ -616,9 +605,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2026-06-15",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 개인정보 처리방침 작성지침(2026.4. 개정)",
@@ -627,9 +615,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2026-04-23",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 가명정보 처리 가이드라인(2026.3. 개정)",
@@ -638,9 +625,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2026-03-31",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 개인정보 처리방침 표준(안)(2026.2.)_파일수정게시('26.7.24.)",
@@ -649,9 +635,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2026-02-27",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 개인정보 질의응답 모음집(2025.12.)",
@@ -660,9 +645,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2025-12-30",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 개인정보 영향평가 수행안내서(2025.10. 개정)_파일수정게시",
@@ -671,9 +655,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2025-12-12",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보의 안전성 확보조치 기준 안내서(2025.11.)",
@@ -682,9 +665,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2025-11-28",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보 영향평가 수행안내서(2025.10. 개정)",
@@ -693,9 +675,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2025-11-19",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 생성형 인공지능(AI) 개발·활용을 위한 개인정보 처리 안내서(2025.8.)",
@@ -704,9 +685,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2025-08-22",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 개인정보 안내서 전체 목록('26.3.31. 기준)",
@@ -715,9 +695,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2025-08-19",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 개인정보 처리 통합 안내서(2025.7.)_파일수정게시",
@@ -726,9 +705,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2025-07-14",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] (전 분야 마이데이터) 개인정보 전송요구권 제도 안내서(2025.4.)",
@@ -737,9 +715,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2025-04-29",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보 처리방침 작성지침(2025.4.)",
@@ -748,9 +725,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2025-04-21",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[기타 자료] 2024 가명정보 활용 우수사례집",
@@ -759,9 +735,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "가이드·안내서",
       "date": "2025-04-10",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 전 분야 마이데이터 전송 절차 및 기술 가이드라인(마이데이터 표준 API 규격 및 명세 포함)",
@@ -770,9 +745,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2025-04-02",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 개인정보관리 전문기관 지정심사 안내서 및 신청 관련 양식",
@@ -781,9 +755,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2025-03-26",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] (전 분야 마이데이터) 개인정보 전송요구권 제도 안내서 초안 공개 및 의견수렴",
@@ -792,9 +765,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2025-03-24",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 안전한 인공지능(AI) 데이터 활용을 위한 AI 프라이버시 리스크 관리 모델",
@@ -803,9 +775,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2025-02-21",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 개인정보 보호 교육 업무 안내서(2024.12.)",
@@ -814,9 +785,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2025-01-21",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 합성데이터 생성·활용 안내서(2024.12.)",
@@ -825,9 +795,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2025-01-03",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보 처리 통합 안내서(안) 공개 및 의견수렴",
@@ -836,9 +805,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2024-12-31",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 고정형 영상정보처리기기 설치·운영 안내서(2024.12.)",
@@ -847,9 +815,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2024-12-30",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 생체정보 보호 안내서(2024.12.)",
@@ -858,9 +825,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2024-12-30",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 스마트도시 개인정보 보호 안내서(2024.12.)",
@@ -869,9 +835,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2024-12-30",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 분야별 개인정보 보호 안내서(2024.12.)",
@@ -880,9 +845,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2024-12-30",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 소상공인을 위한 개인정보 보호 핸드북(2024.12.)",
@@ -891,9 +855,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2024-12-30",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 아동·청소년 개인정보 보호 안내서(2024.12.)",
@@ -902,9 +865,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2024-12-30",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 인터넷 자기게시물 접근배제요청권 안내서(2024.12.)",
@@ -913,9 +875,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2024-12-30",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 긴급상황 시 개인정보 처리 안내서(2024.12.)",
@@ -924,9 +885,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2024-12-30",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 홈페이지 개인정보 노출방지 안내서(2024.4.)",
@@ -935,9 +895,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2024-12-20",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[기타 자료] 개인정보보호책임자(CPO) 핸드북(2024.11.)",
@@ -946,9 +905,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "가이드·안내서",
       "date": "2024-11-19",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보의 안전성 확보조치 기준 안내서(2024.10.)",
@@ -957,9 +915,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2024-10-31",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 개인정보 영향평가 대가산정 가이드(2024.10.)",
@@ -968,9 +925,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2024-10-31",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 이동형 영상정보처리기기를 위한 개인영상정보 보호ㆍ활용 안내서(2024.9.)",
@@ -979,9 +935,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2024-10-14",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 자동화된 결정에 대한 정보주체의 권리 안내서(2024.9.)",
@@ -990,9 +945,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2024-09-26",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 교육분야 가명·익명정보 처리 가이드라인(2024.8.)",
@@ -1001,9 +955,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2024-08-14",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 인공지능(AI) 개발·서비스를 위한 공개된 개인정보 처리 안내서",
@@ -1012,9 +965,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2024-07-19",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 합성데이터 생성 참조모델('24.5.)",
@@ -1023,9 +975,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2024-05-30",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보 처리방침 작성지침(2024.4.)",
@@ -1034,9 +985,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2024-04-30",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] [과거 안내서]개인정보 유출 등 사고대응 매뉴얼(2024.03. 개정)",
@@ -1045,9 +995,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2024-04-29",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보 영향평가 수행안내서(2024.4.)",
@@ -1056,9 +1005,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2024-04-18",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 해외사업자의 개인정보 보호법 적용 안내서(2024.4.)",
@@ -1067,9 +1015,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2024-04-04",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 개인정보 손해배상책임 보장제도 안내서(2024.3.)",
@@ -1078,9 +1025,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2024-03-27",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[기타 자료] 개인정보 보호법 및 시행령 2차 개정사항 안내서(2024.3.) 및 현장설명회(3.18.) 자료",
@@ -1089,9 +1035,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "가이드·안내서",
       "date": "2024-03-12",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[기타 자료] 2023 가명정보 활용 우수사례집",
@@ -1100,9 +1045,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "가이드·안내서",
       "date": "2024-03-04",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 공공분야 가명정보 제공 실무안내서(21.1.)",
@@ -1111,9 +1055,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2024-02-19",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 보건의료데이터 활용 가이드라인(2024.12.)",
@@ -1122,9 +1065,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2024-02-05",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 가명정보 처리 가이드라인(2024.2.)",
@@ -1133,9 +1075,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2024-02-05",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[기타 자료] 개인정보 보호법 및 시행령 개정사항 안내서(2023.12.)",
@@ -1144,9 +1085,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "가이드·안내서",
       "date": "2024-02-02",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] (공공기관/민간분야) 고정형 영상정보처리기기(CCTV) 설치운영 가이드라인 (2024.1. 개정)",
@@ -1155,9 +1095,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2024-01-20",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보 영향평가 사업 대가산정 가이드",
@@ -1166,9 +1105,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2024-01-17",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 정보보호 및 개인정보보호 관리체계(ISMS-P) 인증기준 안내서",
@@ -1177,9 +1115,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2024-01-17",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보보호 가이드라인(공공기관 편)(2023.12. 제정)",
@@ -1188,9 +1125,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2023-12-28",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보보호 가이드라인(통계작성 편)(2023.11. 제정)",
@@ -1199,9 +1135,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2023-11-15",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보 보호 가이드라인(온라인 경품행사편)(2023.5. 제정)",
@@ -1210,9 +1145,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2023-05-03",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[기타 자료] 2022 가명정보 활용 우수사례집",
@@ -1221,9 +1155,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "가이드·안내서",
       "date": "2023-03-27",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보 보호 가이드라인 [인사·노무 편](2023.1. 개정)",
@@ -1232,9 +1165,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2023-01-30",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 보건의료 데이터 활용 가이드라인(2022.12.개정)",
@@ -1243,9 +1175,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2022-12-29",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보의 기술적 관리적 보호조치 기준(제2021-3호) 해설서(2022.10. 개정)",
@@ -1254,9 +1185,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2022-10-07",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 보건의료 데이터 활용 가이드라인(21.1월)",
@@ -1265,9 +1195,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2022-08-31",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보의 기술적 관리적 보호조치 기준(제2021-3호) 해설서(2022.8. 개정)",
@@ -1276,9 +1205,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2022-08-25",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 아동·청소년 개인정보보호 가이드라인(2022.7.제정)",
@@ -1287,9 +1215,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2022-07-22",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 가명정보 처리 가이드라인(2022. 4. 개정)",
@@ -1298,9 +1225,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2022-05-02",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 알기쉬운 개인정보 처리 동의 안내서",
@@ -1309,9 +1235,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2022-03-03",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보 처리방침 작성지침(2022.3월 개정)",
@@ -1320,9 +1245,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2022-03-03",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[기타 자료] 2021 가명정보 활용 우수사례집",
@@ -1331,9 +1255,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "가이드·안내서",
       "date": "2022-02-11",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 스마트도시 개인정보 보호 가이드라인(2021.12. 제정)",
@@ -1342,9 +1265,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2021-12-31",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 긴급상황 시 개인정보 처리 및 보호수칙",
@@ -1353,9 +1275,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2021-10-29",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 가명정보 처리 가이드라인(2021.10.개정)",
@@ -1364,9 +1285,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2021-10-22",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 생체정보 보호 가이드라인(2021.9월)",
@@ -1375,9 +1295,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2021-09-08",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 인공지능(AI) 개인정보보호 자율점검표(개발자·운영자용) 영문판 발간",
@@ -1386,9 +1305,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2021-07-20",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 인공지능(AI) 개인정보보호 자율점검표(개발자·운영자용) (2021.5. 제정)",
@@ -1397,9 +1315,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2021-05-31",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] (공공기관/민간분야)영상정보처리기기(CCTV) 설치운영 가이드라인 (2021.4. 개정)",
@@ -1408,9 +1325,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2021-04-14",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 자율규제 참여 단체사를 위한 업종별 개인정보 처리 가이드(학원업/호텔업/공인중개사업)('20.12.개정)",
@@ -1419,9 +1335,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2020-12-31",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 자율규제단체 참여사를 위한 업종별 개인정보 처리 가이드(대중골프장업, 렌터카업, 여행업)('20.12.개정)",
@@ -1430,9 +1345,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2020-12-31",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보 보호 가이드라인(학원 교습소편)(2020.12.개정)",
@@ -1441,9 +1355,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2020-12-31",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보 보호 가이드라인(사회복지시설편)(2020.12.개정)",
@@ -1452,9 +1365,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2020-12-31",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보 보호 가이드라인(약국편)(2020.12.개정)",
@@ -1463,9 +1375,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2020-12-31",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보 보호 가이드라인(의료기관편)(2020.12.개정)",
@@ -1474,9 +1385,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2020-12-31",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 인터넷 자기게시물 접근배제 요청권 가이드라인(2020.12.개정)",
@@ -1485,9 +1395,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2020-12-30",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보 위험도 분석 기준 및 해설서(2020.12.개정)",
@@ -1496,9 +1405,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2020-12-30",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보의 안전성 확보조치 기준(제2020-2호) 해설서(2020.12.개정)",
@@ -1507,9 +1415,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2020-12-30",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보의 기술적 관리적 보호조치 기준(제2020-5호) 해설서(2020.12.개정)",
@@ -1518,9 +1425,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2020-12-30",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 자동처리되는 개인정보 보호 가이드라인(2020.12.개정)",
@@ -1529,9 +1435,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2020-12-30",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보 보호조치 안내서 (2020.12.개정)",
@@ -1540,9 +1445,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2020-12-30",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보의 암호화 조치 안내서(2020.12.개정)",
@@ -1551,9 +1455,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2020-12-30",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보처리 위수탁 안내서(2020.12.개정)",
@@ -1562,9 +1465,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2020-12-30",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 국내대리인 지정제도 안내서(2020.12. 개정)",
@@ -1573,9 +1475,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2020-12-30",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 온라인 개인정보 처리 가이드라인(2020.12.개정)",
@@ -1584,9 +1485,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2020-12-30",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보 영향평가 수행 안내서(2020.12.개정)",
@@ -1595,9 +1495,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2020-12-30",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보 처리방침 작성 가이드라인(2020.12. 개정)",
@@ -1606,9 +1505,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2020-12-30",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] (공공기관/민간분야)영상정보처리기기 설치운영 가이드라인 (2020.12. 개정)",
@@ -1617,9 +1515,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2020-12-30",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보 수집 최소화 가이드라인.(*개인정보 수집 제공 동의서 작성 가이드라인 포함)(2020.12. 개정)",
@@ -1628,9 +1525,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2020-12-30",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 홈페이지 개인정보 노출방지 안내서",
@@ -1639,9 +1535,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2020-12-30",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보 유출 대응 메뉴얼",
@@ -1650,9 +1545,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2020-12-30",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 보건의료 데이터 활용 가이드라인",
@@ -1661,9 +1555,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2020-12-23",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 교육분야 가명·익명정보 처리 가이드라인",
@@ -1672,9 +1565,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2020-12-23",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[현재 안내서] 2020 개인정보 보호 법령 및 지침·고시 해설서",
@@ -1683,9 +1575,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "현행 안내서",
       "date": "2020-12-02",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보 손해배상책임 보장제도 안내서",
@@ -1694,9 +1585,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2020-11-20",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 가명정보 처리 가이드라인",
@@ -1705,9 +1595,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2020-09-24",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보 침해요인 평가 지침",
@@ -1716,9 +1605,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2016-08-12",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 영상정보처리기기 설치ㆍ운영 가이드 라인",
@@ -1727,9 +1615,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2012-11-28",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보 암호화 조치 안내서",
@@ -1738,9 +1625,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2012-10-16",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보보호 가이드라인 [학원·교습소 편]",
@@ -1749,9 +1635,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2012-09-24",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 소상공인용 개인정보 보호조치 구현가이드",
@@ -1760,9 +1645,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2012-08-16",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보보호 가이드라인 [인사·노무 편]",
@@ -1771,9 +1655,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2012-08-01",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 홈페이지 개인정보 노출방지 가이드라인 (Ver 4.0 )",
@@ -1782,9 +1665,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2012-07-30",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보 위험도 분석 기준 및 해설서 공고",
@@ -1793,9 +1675,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2012-04-04",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 뉴미디어 서비스 개인정보보호 가이드라인",
@@ -1804,9 +1685,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2012-01-11",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보 보호법령 및 지침 고시 해설서",
@@ -1815,9 +1695,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2011-12-15",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보처리방침 작성예시",
@@ -1826,9 +1705,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2011-12-14",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 표준개인정보보호지침",
@@ -1837,9 +1715,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2011-10-04",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보의 안전성 확보조치 기준 고시 및 해설서",
@@ -1848,9 +1725,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2011-09-30",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보 영향평가에 관한 고시 및 해설서",
@@ -1859,9 +1735,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2011-09-29",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 개인정보보호법 시행대비 개인정보 처리단계별 의무조치사항 안내",
@@ -1870,9 +1745,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2011-07-15",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 공공기관 I-PIN 의무도입 적용지침",
@@ -1881,9 +1755,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2011-05-31",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 공공기관 홈페이지 개인정보 노출방지 가이드라인(2011년 개정판)",
@@ -1892,9 +1765,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2011-05-12",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 사업자 개인정보보호 개선모델",
@@ -1903,9 +1775,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2011-03-23",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "[과거 안내서] 공공기관 개인정보 영향평가 수행 안내서(개정판)",
@@ -1914,9 +1785,8 @@
       "publisher": "개인정보보호위원회",
       "kind": "과거 안내서",
       "date": "2011-01-25",
-      "status": "최근 자동 확인 불가",
-      "source": "pipc",
-      "warning": true
+      "status": "",
+      "source": "pipc"
     },
     {
       "title": "에이전틱 AI 제로트러스트 안내서",
@@ -5028,7 +4898,7 @@
       "topic": "licenses",
       "publisher": "디자인 자료",
       "kind": "라이선스·이용 조건",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "status": "원문 응답 확인",
       "id": "tabler",
       "baseline": "c7d24ecd746ff46d2a92807d5219563cfcb8d34d1ceffcd06bfbdf8935d18a44",
@@ -5052,7 +4922,7 @@
       "topic": "licenses",
       "publisher": "디자인 자료",
       "kind": "라이선스·이용 조건",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "status": "원문 응답 확인",
       "id": "undraw",
       "baseline": "875375da443474a7b5c77a744766dc890692d1dd64c9d46f8efc0b4b9b14dac2",
@@ -5065,7 +4935,7 @@
       "topic": "licenses",
       "publisher": "디자인 자료",
       "kind": "라이선스·이용 조건",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "status": "원문 응답 확인",
       "id": "svgrepo",
       "baseline": "3632ce7decd1f5bc5c56feeb8fb3d19a099823af874a861de385ef7b4d3df5cf",
@@ -5089,7 +4959,7 @@
       "topic": "licenses",
       "publisher": "디자인 자료",
       "kind": "라이선스·이용 조건",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "status": "원문 응답 확인",
       "id": "manypixels",
       "baseline": "73c45ea3ad84fdb00917f0054f0ecf120012dfdfac3fa0a69a2c2ff29c7d1eb4",
@@ -5102,7 +4972,7 @@
       "topic": "licenses",
       "publisher": "디자인 자료",
       "kind": "라이선스·이용 조건",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "status": "원문 응답 확인",
       "id": "haikei",
       "baseline": "79d2c2e0aa17d1308b2299e3cae771743c14d5e338dabce3f3f4aff66df104d8",
@@ -5115,7 +4985,7 @@
       "topic": "licenses",
       "publisher": "디자인 자료",
       "kind": "라이선스·이용 조건",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "status": "원문 응답 확인",
       "id": "3dicons",
       "baseline": "01d633d3ab3ddb128509c9af910f995bd59040d5ec0bd7ec435a4afec0aca37a",
@@ -5128,7 +4998,7 @@
       "topic": "licenses",
       "publisher": "디자인 자료",
       "kind": "라이선스·이용 조건",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "status": "원문 응답 확인",
       "id": "material",
       "baseline": "0ffddef9e48f8a09aed5caf2d44f7ba1c1be2d9b8e0a6f693b1635b2d5566645",
@@ -5152,7 +5022,7 @@
       "topic": "licenses",
       "publisher": "디자인 자료",
       "kind": "라이선스·이용 조건",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "status": "원문 응답 확인",
       "id": "heroicons",
       "baseline": "85e2da595f664dcbbc52f9d36e792d85b495520326297a7104e1ea7f668e6678",
@@ -5165,7 +5035,7 @@
       "topic": "licenses",
       "publisher": "디자인 자료",
       "kind": "라이선스·이용 조건",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "status": "원문 응답 확인",
       "id": "cisco",
       "baseline": "1736d28aef46c488a2dd24bdf8279bf8fc81c6bc2492071e8efc384ea5c29345",
@@ -5178,7 +5048,7 @@
       "topic": "licenses",
       "publisher": "디자인 자료",
       "kind": "라이선스·이용 조건",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "status": "원문 응답 확인",
       "id": "phosphor",
       "baseline": "4d293b5ac9f8c326b398e6b7dc44cb3d4092b2a2953282360893cc678ff55339",
@@ -5191,7 +5061,7 @@
       "topic": "licenses",
       "publisher": "디자인 자료",
       "kind": "라이선스·이용 조건",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "status": "원문 응답 확인",
       "id": "drawkit",
       "baseline": "89cdb8b7db064ceb156ae8b7408b1babe6ae42effe4d8cd7f3ad2ad148090276",
@@ -5204,7 +5074,7 @@
       "topic": "licenses",
       "publisher": "디자인 자료",
       "kind": "라이선스·이용 조건",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "status": "원문 변경 감지 · 검토 필요",
       "id": "heropatterns",
       "baseline": "cfdd37a9b22f59a003f37a54c7cf31a14c1cd3b9a14016d052d0a0f60736960b",
@@ -5217,7 +5087,7 @@
       "topic": "licenses",
       "publisher": "디자인 자료",
       "kind": "라이선스·이용 조건",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "status": "원문 응답 확인",
       "id": "fluentemoji",
       "baseline": "1f17794ed0a91f046d197aec731e880a0d318af4832967ff8d86580a16520f6e",
@@ -5230,7 +5100,7 @@
       "topic": "licenses",
       "publisher": "디자인 자료",
       "kind": "라이선스·이용 조건",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "status": "원문 응답 확인",
       "id": "lucide",
       "baseline": "80369a9b8d931cc35e36625742b352ff5745c9e61c05ce8b11ccfcfcb5b7e115",
@@ -5243,7 +5113,7 @@
       "topic": "licenses",
       "publisher": "디자인 자료",
       "kind": "라이선스·이용 조건",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "status": "원문 응답 확인",
       "id": "stocksnap",
       "baseline": "0e13c08ccad53c8c29fb616869ff78536c709550a6978c7ee48e5fad610d6750",
@@ -5256,7 +5126,7 @@
       "topic": "licenses",
       "publisher": "디자인 자료",
       "kind": "라이선스·이용 조건",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "status": "원문 응답 확인",
       "id": "opendoodles",
       "baseline": "16fe90824b7bd4fc8d90d91e022c4cab13a2c480abb797a9daeff60f7d96107c",
@@ -5269,7 +5139,7 @@
       "topic": "licenses",
       "publisher": "디자인 자료",
       "kind": "라이선스·이용 조건",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "status": "원문 응답 확인",
       "id": "bootstrap",
       "baseline": "f5a87679998b42b650bc096565dcdc378f409a47f8e64d6c4e182e2597aed1fa",
@@ -5282,7 +5152,7 @@
       "topic": "licenses",
       "publisher": "디자인 자료",
       "kind": "라이선스·이용 조건",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "status": "원문 응답 확인",
       "id": "storyset",
       "baseline": "2af4dd5750395adc09b4f24950de449764070f9d7431a24259e2afc4d42bb40d",
@@ -5295,7 +5165,7 @@
       "topic": "licenses",
       "publisher": "디자인 자료",
       "kind": "라이선스·이용 조건",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "status": "원문 응답 확인",
       "id": "svgbackgrounds",
       "baseline": "658af85adcb179a37f357ebd1bdead616f59a4d8487a16e89f4f56a7b55fd3bf",
@@ -5308,7 +5178,7 @@
       "topic": "licenses",
       "publisher": "디자인 자료",
       "kind": "라이선스·이용 조건",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "status": "원문 응답 확인",
       "id": "openpeeps",
       "baseline": "9b1f089a471072072f4e52eb3441d7730d5f309f78f30c0fd02472b1b81f7085",
@@ -5321,7 +5191,7 @@
       "topic": "licenses",
       "publisher": "디자인 자료",
       "kind": "라이선스·이용 조건",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "status": "원문 응답 확인",
       "id": "iconoir",
       "baseline": "6ce9dd88e7690bb616cbca555034d64f4ff2910483f3b42450443fdfc3597439",
@@ -5334,7 +5204,7 @@
       "topic": "licenses",
       "publisher": "디자인 자료",
       "kind": "라이선스·이용 조건",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "status": "원문 응답 확인",
       "id": "wikimedia",
       "baseline": "1941898e4993d012f37cfeba86b2f9035ffbaad2e0f5006440f7fdd48d13ff71",
@@ -5347,7 +5217,7 @@
       "topic": "licenses",
       "publisher": "디자인 자료",
       "kind": "라이선스·이용 조건",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "status": "원문 응답 확인",
       "id": "fontawesome",
       "baseline": "f5352f350d385cafe477b675cd3269d70582307bf30421fba562f2f2ff3f6ced",
@@ -5360,11 +5230,11 @@
       "topic": "licenses",
       "publisher": "디자인 자료",
       "kind": "라이선스·이용 조건",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "status": "원문 변경 감지 · 검토 필요",
       "id": "openverse",
       "baseline": "9d9fad3c02ac52cd39dda9775fd169f95af1f77454f08ea6eaefd4bc026b2214",
-      "digest": "4700e4e32aaa4bf5d47a650b145f8c39cc58207628c7eaabb0e5c1d94142805c",
+      "digest": "a770b6706d2b495ae1dc5237589940c5e85085cb52bfae6b20446e8be8c1d352",
       "warning": true
     },
     {
@@ -5384,7 +5254,7 @@
       "topic": "licenses",
       "publisher": "디자인 자료",
       "kind": "라이선스·이용 조건",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "status": "원문 응답 확인",
       "id": "azure",
       "baseline": "eefbdd1c4d7260469247a2ce36c210844be6fd23558a32364c76a2d54a6167bd",
@@ -5397,7 +5267,7 @@
       "topic": "licenses",
       "publisher": "디자인 자료",
       "kind": "라이선스·이용 조건",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "status": "원문 응답 확인",
       "id": "aws",
       "baseline": "d2c59d31e1496749c3421511431283ce9eaf669a95b2d45203260ab6d89f500e",
@@ -5421,7 +5291,7 @@
       "topic": "licenses",
       "publisher": "디자인 자료",
       "kind": "라이선스·이용 조건",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "status": "원문 응답 확인",
       "id": "icons8",
       "baseline": "f55f8aca2b51da275994ff9441b30505fc2b276df3dc899d899d9ba2a1a9e84a",
@@ -5434,7 +5304,7 @@
       "topic": "licenses",
       "publisher": "공공누리",
       "kind": "공공저작물·저작권 정책",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "status": "원문 변경 감지 · 검토 필요",
       "id": "kogl",
       "baseline": "ade2e5c87ea2f141125616037a258eb37afcdbb838b1fe0f38f8501c370781fa",
@@ -5447,7 +5317,7 @@
       "topic": "licenses",
       "publisher": "금융위원회",
       "kind": "공공저작물·저작권 정책",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "status": "원문 응답 확인",
       "id": "fsc-policy",
       "baseline": "e5e6fecabdcacbd86039c1fa8b70e90bfe12e62b4c3896b0ddf6614e7014c850",
@@ -5460,10 +5330,12 @@
       "topic": "licenses",
       "publisher": "한국인터넷진흥원",
       "kind": "공공저작물·저작권 정책",
-      "date": "",
-      "status": "원문 자동 확인 불가 · 직접 확인 필요",
+      "date": "2026-11-30",
+      "status": "원문 응답 확인",
       "id": "kisa-policy",
-      "warning": true
+      "baseline": "243e3f3830d5ac6d2edb7611b84d6662dfad36bc894cda6c468cab6050955cab",
+      "digest": "243e3f3830d5ac6d2edb7611b84d6662dfad36bc894cda6c468cab6050955cab",
+      "warning": false
     }
   ]
 }
